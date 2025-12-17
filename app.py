@@ -1,9 +1,9 @@
-import pandas as pd
-import numpy as np
 import streamlit as st
-from sklearn.model_selection import train_test_split
-from sklearn.linear_model import LinearRegression
+import pandas as pd
+from sklearn.preprocessing import OneHotEncoder
 from sklearn.compose import ColumnTransformer
+from sklearn.linear_model import LinearRegression
+
 
 st.set_page_config(page_title="Abc Insurance Quatation:", page_icon="📑❤️", layout="centered")
 st.title("Insurance Quatation APP")
